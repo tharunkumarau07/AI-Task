@@ -1,0 +1,55 @@
+{
+  "sample_inputs": [
+    {
+      "id": "hot_lead",
+      "description": "High-urgency lead with confirmed budget",
+      "input": {
+        "name": "John Smith",
+        "email": "john@acme.com",
+        "message": "We need to deploy an AI pipeline ASAP. Budget is approved. Looking to start this week.",
+        "budget": "$10,000",
+        "timeline": "ASAP",
+        "company": "Acme Corp",
+        "phone": "+1-555-0100"
+      },
+      "expected_output": {
+        "category": "HOT",
+        "reason": "Urgent timeline + approved high budget",
+        "response": "Hi John, we're excited to move fast with Acme Corp — let's set up a call today to get things started right away!"
+      }
+    },
+    {
+      "id": "warm_lead",
+      "description": "Interested lead but exploring options",
+      "input": {
+        "name": "Sarah Chen",
+        "email": "sarah@startup.io",
+        "message": "We're looking into marketing automation tools. Comparing a few vendors right now.",
+        "budget": "$2,000",
+        "timeline": "Next quarter",
+        "company": "StartupIO"
+      },
+      "expected_output": {
+        "category": "WARM",
+        "reason": "Moderate budget, evaluating vendors, no urgency",
+        "response": "Hi Sarah, thanks for considering us! I'd love to walk you through how we compare and find the best fit for StartupIO."
+      }
+    },
+    {
+      "id": "cold_lead",
+      "description": "Low-intent exploratory inquiry",
+      "input": {
+        "name": "Mike Johnson",
+        "email": "mike@personal.com",
+        "message": "Just curious what AI tools you offer. Not sure if we need anything yet.",
+        "budget": null,
+        "timeline": null
+      },
+      "expected_output": {
+        "category": "COLD",
+        "reason": "No budget, no timeline, exploratory only",
+        "response": "Hi Mike, happy to share what we do! Here's a quick overview — feel free to reply if something catches your eye."
+      }
+    }
+  ]
+}
